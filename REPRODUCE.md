@@ -1,3 +1,17 @@
+## Starting from the GitHub repository
+
+Download the [complete source archive](https://github.com/samuelsongsam/prime-sum-graph-lean/raw/6f1fd3998f97e2d3cc769d5c7d409e5d0f75e834/prime-sum-graph-lean-source.tar.gz) or use the archive in your clone. Verify and unpack it before running the steps below:
+
+```sh
+printf '%s\n' 'd9ee4c10541a7c121318f332f2e0d4fbfbd31f4beb101f50df4fb97779e4e49b  prime-sum-graph-lean-source.tar.gz' | sha256sum -c -
+mkdir -p prime-sum-source
+tar -xzf prime-sum-graph-lean-source.tar.gz -C prime-sum-source
+cd prime-sum-source
+python3 replay.py --verify-only
+```
+
+The source tree, replay scripts, dependency locks, notices and provenance are inside the archive. All commands below are run in the extracted source directory.
+
 # Reproducing the proof
 
 Requirements: Lean v4.33.1, its standard toolchain, Python 3, Git, a sufficiently provisioned machine (ample disk and RAM for the analytic dependencies), and the pinned dependencies. Lean and mathlib versions must not be silently upgraded. The exact source manifest and dependency locks are in this tree.
